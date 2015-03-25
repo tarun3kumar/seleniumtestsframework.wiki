@@ -3,7 +3,7 @@
 	    <td rowspan="9">
 <a href="http://imgur.com/FsP0zlB"><img src="http://i.imgur.com/FsP0zlB.png" title="source: imgur.com" /></a>
             </td>
-	    <td width="200px"><a href="http://www.seleniumtests.com/2013/10/announcing-selenium-tests-automation.html">What is STF?</a></td>
+	    <td width="300px"><a href="http://www.seleniumtests.com/2013/10/announcing-selenium-tests-automation.html">What is STF?</a></td>
      <tr>                                                                                               
 	    <td><a href="http://www.seleniumtests.com/2013/12/stf-test-report-snapshots.html">Awesome STF Test Reports</a></td>
 	 </tr>
