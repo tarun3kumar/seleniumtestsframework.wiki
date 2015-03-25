@@ -1,7 +1,7 @@
 <table> 
     <tr>
 	    <td >
-<a href="http://imgur.com/FsP0zlB"><img src="http://i.imgur.com/FsP0zlB.png" title="source: imgur.com" /></a>
+<img src="https://github.com/TestingForum/seleniumtestsframework/blob/master/STFTestReport.png"/>
             </td>
    </tr>
 </table>   
